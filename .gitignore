@@ -5,6 +5,7 @@
 # Local workspace notes and project data
 /GEMINI.md
 /windturbine_6dof/
+/docs/
 
 # Local Python virtual environment and build artifacts
 /venv/
