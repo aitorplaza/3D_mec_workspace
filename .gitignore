@@ -1,0 +1,25 @@
+# Independent sub-repositories (each has its own Git repository)
+/lib_3d_mec_ginac/
+/pylib3d-mec-ginac/
+
+# Local workspace notes and project data
+/GEMINI.md
+/windturbine_6dof/
+
+# Local Python virtual environment and build artifacts
+/venv/
+/build/
+/dist/
+/include/
+/lib/
+__pycache__/
+*.py[cod]
+*.so
+*.so.*
+*.egg-info/
+
+# Temporary / editor files
+.vscode/
+.idea/
+*.swp
+*~
