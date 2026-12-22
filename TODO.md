@@ -4,7 +4,7 @@ Pendientes identificados para `pylib3d-mec-ginac`, `lib_3d_mec_ginac` y el works
 
 - [ ] **Ramas y `feature/pyqt-ide`**
   - Decidir si fusionar la rama `feature/pyqt-ide` (IDE en PyQt5) en `master` o dejarla aparte como experimento.
-  - En GitHub, cambiar la rama por defecto de `lib_3d_mec_ginac` a `main` (`origin/HEAD` sigue apuntando a `origin/master`).
+  - ~~En GitHub, cambiar la rama por defecto de `lib_3d_mec_ginac` a `main` (`origin/HEAD` ya apunta a `origin/main`).~~ ✅
 
 - [x] **Robustez de `new_base(...)` y `v.base = ...`**
   - `new_base` ahora muestra un `TypeError` claro si se le pasa una tupla/lista como `rotation_angle` (ej. el retorno de `new_coord(...)`).
