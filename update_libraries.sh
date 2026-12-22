@@ -41,7 +41,7 @@ cp -r "${WORKSPACE_DIR}/include/lib_3d_mec_ginac"/* "${PYTHON_DIR}/include/"
 
 echo "=== 4. Reinstalando la librería de Python en el entorno virtual ==="
 cd "${WORKSPACE_DIR}"
-INSTALL_GUI=false "${VENV_DIR}/bin/pip" install --force-reinstall --no-build-isolation "./pylib3d-mec-ginac"
+INSTALL_GUI="${INSTALL_GUI:-false}" "${VENV_DIR}/bin/pip" install --force-reinstall --no-build-isolation "./pylib3d-mec-ginac"
 
 echo "=== 5. Verificando la instalación ==="
 "${VENV_DIR}/bin/python" -c "import lib3d_mec_ginac; print('¡Librería de Python importada con éxito!')"
