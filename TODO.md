@@ -13,5 +13,5 @@ Pendientes identificados para `pylib3d-mec-ginac`, `lib_3d_mec_ginac` y el works
 - [ ] **Dependencia de `openscad` en ejemplos 3D**
   - Comprobar si `openscad` está disponible en el sistema antes de lanzar el subproceso y mostrar un aviso claro (o usar primitivas VTK) en lugar de fallar con `FileNotFoundError`.
 
-- [ ] **Símbolos por defecto adicionales**
-  - Valorar si conviene exportar `t` (tiempo) a nivel de módulo como ya se hizo con `xyz`, `O` y `abs`.
+- [x] **Símbolos por defecto adicionales**
+  - Decidido mantener `t` (tiempo) accesible únicamente vía `get_time()` para evitar colisiones con variables comunes de usuario (ej. `t = np.linspace(...)`).
